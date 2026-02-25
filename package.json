@@ -1,42 +1,83 @@
 {
-  "name": "acc_toolbar",
-  "version": "1.0.0",
-  "description": "Accessibility Toolbar Plugin",
-  "main": "gulpfile.js",
+  "name": "ngx-acc-toolbar",
+  "version": "17.0.0",
+  "description": "Accessibility Toolbar for Angular 17+ - Toolbar aksesibilitas yang dapat dikonfigurasi dan reusable",
+  "main": "dist/ngx-acc-toolbar/index.js",
+  "types": "dist/ngx-acc-toolbar/index.d.ts",
+  "module": "dist/ngx-acc-toolbar/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./dist/ngx-acc-toolbar/index.d.ts",
+      "import": "./dist/ngx-acc-toolbar/index.mjs",
+      "require": "./dist/ngx-acc-toolbar/index.js"
+    }
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "ng": "ng",
+    "start": "ng serve demo",
+    "build": "ng build",
+    "build:lib": "ng-packagr -p src/lib/ng-package.json",
+    "build:demo": "ng build demo",
+    "watch": "ng build --watch --configuration development",
+    "watch:lib": "ng-packagr -p src/lib/ng-package.json --watch",
+    "test": "ng test",
+    "lint": "ng lint",
+    "package": "npm run build:lib && npm pack dist/ngx-acc-toolbar",
+    "publish": "npm run build:lib && npm publish dist/ngx-acc-toolbar --access=public"
   },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/mickidum/acc_toolbar.git"
   },
   "keywords": [
-    "Accessibility",
-    "Toolbar",
-    "Toolbox",
-    "Plugin"
+    "accessibility",
+    "a11y",
+    "toolbar",
+    "angular",
+    "angular17",
+    "wcag",
+    "inclusive",
+    "bahasa-indonesia",
+    "bahasa indonesia"
   ],
   "author": "mickidum",
   "license": "ISC",
-  "devDependencies": {
-    "browser-sync": "^2.26.5",
-    "gulp": "^4.0.1",
-    "gulp-autoprefixer": "^6.1.0",
-    "gulp-cache": "^1.1.1",
-    "gulp-clean-css": "^4.2.0",
-    "gulp-concat": "^2.6.1",
-    "gulp-file-include": "^2.0.1",
-    "gulp-htmlmin": "^5.0.1",
-    "gulp-notify": "^3.2.0",
-    "gulp-rename": "^1.4.0",
-    "gulp-sass": "^4.0.2",
-    "gulp-uglify": "^3.0.2",
-    "gulp-util": "^3.0.8",
-    "rimraf": "^2.6.3"
+  "peerDependencies": {
+    "@angular/animations": "^17.0.0",
+    "@angular/common": "^17.0.0",
+    "@angular/compiler": "^17.0.0",
+    "@angular/core": "^17.0.0",
+    "@angular/forms": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0",
+    "@angular/platform-browser-dynamic": "^17.0.0",
+    "rxjs": "^7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "^0.14.0"
   },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.0.0",
+    "@angular/cli": "^17.0.0",
+    "@angular/compiler-cli": "^17.0.0",
+    "@types/jasmine": "^5.1.0",
+    "@types/node": "^20.10.0",
+    "jasmine-core": "^5.1.0",
+    "karma": "^6.4.0",
+    "karma-chrome-launcher": "^3.2.0",
+    "karma-coverage": "^2.2.0",
+    "karma-jasmine": "^5.1.0",
+    "karma-jasmine-html-reporter": "^2.1.0",
+    "ng-packagr": "^17.0.0",
+    "typescript": "~5.2.2"
+  },
+  "contributors": [
+    {
+      "name": "mickidum",
+      "url": "https://github.com/mickidum",
+      "contribution": "Original Accessibility Toolbar Plugin concept and implementation"
+    }
+  ],
   "bugs": {
     "url": "https://github.com/mickidum/acc_toolbar/issues"
   },
-  "homepage": "https://github.com/mickidum/acc_toolbar#readme",
-  "dependencies": {}
+  "homepage": "https://github.com/mickidum/acc_toolbar#readme"
 }

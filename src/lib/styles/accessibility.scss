@@ -1,0 +1,91 @@
+/* ================================
+   Accessibility Toolbar Styles
+   ================================ */
+
+/* Contrast Modes */
+body.mic-toolbox-contrast-monochrome {
+  filter: grayscale(100%);
+  * {
+    color: #000 !important;
+    background: #fff !important;
+    border-color: #000 !important;
+  }
+}
+
+body.mic-toolbox-contrast-soft {
+  background: #f5f5f5 !important;
+  * {
+    background: #f5f5f5 !important;
+    color: #333 !important;
+  }
+}
+
+body.mic-toolbox-contrast-hard {
+  filter: invert(1);
+  img {
+    filter: invert(1) !important;
+  }
+}
+
+/* Animations Disabled */
+body.mic-toolbox-disable-buttons-animations {
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Font Readable */
+body.mic-toolbox-fonts-simple {
+  * {
+    font-family: Arial, sans-serif !important;
+    letter-spacing: 0.1em !important;
+    line-height: 1.6 !important;
+  }
+}
+
+/* Content Highlighting */
+body.mic-toolbox-content-links a {
+  text-decoration: underline !important;
+  border-bottom: 3px solid #ffff00 !important;
+}
+
+body.mic-toolbox-content-headers {
+  h1, h2, h3, h4, h5, h6 {
+    border: 2px solid #ffff00 !important;
+    background: #ffffcc !important;
+    padding: 5px !important;
+  }
+}
+
+body.mic-toolbox-content-images img {
+  &::after {
+    content: attr(alt);
+    display: block;
+    font-size: 12px;
+    background: #ffff99;
+    color: #333;
+    padding: 5px;
+    border-top: 1px solid #ccc;
+  }
+}
+
+/* Cursor Changes */
+body.mic-toolbox-cursor-big-white {
+  cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="white" stroke="black" stroke-width="2"/></svg>') 16 16, auto !important;
+  * {
+    cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="white" stroke="black" stroke-width="2"/></svg>') 16 16, auto !important;
+  }
+}
+
+body.mic-toolbox-cursor-big-black {
+  cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="black" stroke="white" stroke-width="2"/></svg>') 16 16, auto !important;
+  * {
+    cursor: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32"><circle cx="16" cy="16" r="15" fill="black" stroke="white" stroke-width="2"/></svg>') 16 16, auto !important;
+  }
+}
+
+/* Zoom/Magnification */
+body.mic-toolbox-zoom-up {
+  zoom: 125%;
+}

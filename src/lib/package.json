@@ -1,0 +1,68 @@
+{
+  "name": "ngx-acc-toolbar",
+  "version": "17.0.0",
+  "description": "Accessibility Toolbar Component untuk Angular 17+ - Komponen toolbar aksesibilitas yang reusable dan dapat dikonfigurasi",
+  "license": "ISC",
+  "author": "mickidum",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mickidum/acc_toolbar.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mickidum/acc_toolbar/issues"
+  },
+  "homepage": "https://github.com/mickidum/acc_toolbar#readme",
+  "keywords": [
+    "accessibility",
+    "a11y",
+    "toolbar",
+    "angular",
+    "angular17",
+    "wcag",
+    "inclusive",
+    "bahasa-indonesia"
+  ],
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "module": "./dist/index.mjs",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "ng build",
+    "build:lib": "ng build ngx-acc-toolbar",
+    "package": "npm run build:lib",
+    "test": "ng test",
+    "lint": "ng lint"
+  },
+  "peerDependencies": {
+    "@angular/animations": "^17.0.0",
+    "@angular/common": "^17.0.0",
+    "@angular/compiler": "^17.0.0",
+    "@angular/core": "^17.0.0",
+    "@angular/forms": "^17.0.0",
+    "@angular/platform-browser": "^17.0.0",
+    "@angular/platform-browser-dynamic": "^17.0.0",
+    "rxjs": "^7.8.0",
+    "tslib": "^2.3.0",
+    "zone.js": "^0.14.0"
+  },
+  "devDependencies": {
+    "@angular-devkit/build-angular": "^17.0.0",
+    "@angular/cli": "^17.0.0",
+    "@angular/compiler-cli": "^17.0.0",
+    "typescript": "~5.2.2"
+  },
+  "contributors": [
+    {
+      "name": "mickidum",
+      "url": "https://github.com/mickidum",
+      "contribution": "Original Accessibility Toolbar Plugin concept and implementation"
+    }
+  ],
+  "sideEffects": false
+}
